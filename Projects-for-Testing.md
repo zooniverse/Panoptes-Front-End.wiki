@@ -15,3 +15,9 @@ This page is to list projects which can be used to test the various features in 
 ---
 
 Add other projects here...
+
+---
+## Alternatively...
+
+Visit the pseudo-project [http://localhost:3735/dev/classifier](http://localhost:3735/dev/classifier) when you are running your own instance... 
+

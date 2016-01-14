@@ -2,8 +2,8 @@ This page is to list projects which can be used to test the various features in 
 
 ## Flipbook/multiple image subjects
 
-* [itsravenous/multi-img-subjects](https://www.zooniverse.org/projects/itsravenous/multi-img-subjects)
-* Owner: https://github.com/itsravenous
+* [itsravenous/multi-img-subjects](https://preview.zooniverse.org/panoptes-front-end/projects/itsravenous/multi-img-subjects)
+* Owner: https://github.com/itsravenous (Tom Jenkins)
 
 ---
 
